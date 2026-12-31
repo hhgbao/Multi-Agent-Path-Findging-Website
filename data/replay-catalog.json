@@ -1,0 +1,587 @@
+[
+  {
+    "id": "n0",
+    "group": "confirmatory",
+    "title": "Centralized finishes first on reliable links",
+    "jobs": [
+      315,
+      316,
+      317
+    ],
+    "focus": 5,
+    "description": "All 16 robots qualify by tick 101 with Centralized and by tick 126 with D-learn. Under D-rule, a robot runs out of energy at tick 96 after 12 qualified exits.",
+    "marks": [
+      {
+        "tick": 96,
+        "label": "D-rule stops"
+      },
+      {
+        "tick": 101,
+        "label": "Centralized finishes"
+      },
+      {
+        "tick": 126,
+        "label": "D-learn finishes"
+      }
+    ],
+    "case": "b10-102603-16-4-nominal",
+    "family": "offset-aisles",
+    "seed": 102603,
+    "networkSeed": 121603,
+    "network": "N0",
+    "hash": "8d648b9c8cbbd0a548590d3f74a0aeeb75c64dc81f889a343dc69f426c326867",
+    "energy": "nominal",
+    "robotCount": 16,
+    "portCount": 4,
+    "duration": 126,
+    "runs": [
+      {
+        "method": "C",
+        "job": 315,
+        "endTick": 101,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0315.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "server_response_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "6e7983b8ea3baa67a4e9ec34e57c1222a9e5fa9f181fd900b6f02749f70d7181"
+        }
+      },
+      {
+        "method": "DR",
+        "job": 316,
+        "endTick": 96,
+        "outcome": "battery_failure",
+        "qualified": 12,
+        "source": "evidence/raw/confirmatory/0316.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "4941fe28f0278e8268ac974ff0cf47d55baff4b61ea6672440ae57da28be8812"
+        }
+      },
+      {
+        "method": "DL",
+        "job": 317,
+        "endTick": 126,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0317.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "ebd499af5859ad8088b6420f8e50cf6721903364d8b81d1bb81943061cafbdd4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n2-main",
+    "group": "confirmatory",
+    "title": "How packet loss affects each method",
+    "jobs": [
+      318,
+      319,
+      320
+    ],
+    "focus": 5,
+    "description": "The server receives 2,827 of 4,080 reports but never gets all 17 for the same tick. Under D-rule, 12 robots qualify before robot 5 runs out of energy. Under D-learn, all 16 qualify.",
+    "marks": [
+      {
+        "tick": 8,
+        "label": "First port change"
+      },
+      {
+        "tick": 59,
+        "label": "Charging begins under D-learn"
+      },
+      {
+        "tick": 95,
+        "label": "D-rule stops"
+      },
+      {
+        "tick": 109,
+        "label": "Robot 5 reaches EXIT"
+      },
+      {
+        "tick": 127,
+        "label": "D-learn finishes"
+      },
+      {
+        "tick": 240,
+        "label": "Centralized reaches the time limit"
+      }
+    ],
+    "case": "b10-102603-16-4-nominal",
+    "family": "offset-aisles",
+    "seed": 102603,
+    "networkSeed": 121603,
+    "network": "N2",
+    "hash": "8d648b9c8cbbd0a548590d3f74a0aeeb75c64dc81f889a343dc69f426c326867",
+    "energy": "nominal",
+    "robotCount": 16,
+    "portCount": 4,
+    "duration": 240,
+    "runs": [
+      {
+        "method": "C",
+        "job": 318,
+        "endTick": 240,
+        "outcome": "tick_budget",
+        "qualified": 0,
+        "source": "evidence/raw/confirmatory/0318.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "wall_s"
+          ],
+          "sha256": "4f2528200f9cae134e784e2f57ea385fc21a5f93de2b2a895546f4bc5d85a015"
+        }
+      },
+      {
+        "method": "DR",
+        "job": 319,
+        "endTick": 95,
+        "outcome": "battery_failure",
+        "qualified": 12,
+        "source": "evidence/raw/confirmatory/0319.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "fc07644798377ed6250c8fa306c6ebc39b7316fe3ffaf060080f70e38a64ff2e"
+        }
+      },
+      {
+        "method": "DL",
+        "job": 320,
+        "endTick": 127,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0320.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "5bd8223ad1d329bc5252450aa5acf2507e4be33a671da67e691bb31bf4a43131"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n4",
+    "group": "confirmatory",
+    "title": "A three-tick delay in each direction",
+    "jobs": [
+      321,
+      322,
+      323
+    ],
+    "focus": 5,
+    "description": "The team finishes at tick 122 with D-rule and tick 139 with D-learn. The centralized run ends at tick 214 when a robot runs out of energy. Only one robot exits with enough charge.",
+    "marks": [
+      {
+        "tick": 122,
+        "label": "D-rule finishes"
+      },
+      {
+        "tick": 139,
+        "label": "D-learn finishes"
+      },
+      {
+        "tick": 214,
+        "label": "Centralized stops"
+      }
+    ],
+    "case": "b10-102603-16-4-nominal",
+    "family": "offset-aisles",
+    "seed": 102603,
+    "networkSeed": 121603,
+    "network": "N4",
+    "hash": "8d648b9c8cbbd0a548590d3f74a0aeeb75c64dc81f889a343dc69f426c326867",
+    "energy": "nominal",
+    "robotCount": 16,
+    "portCount": 4,
+    "duration": 214,
+    "runs": [
+      {
+        "method": "C",
+        "job": 321,
+        "endTick": 214,
+        "outcome": "battery_failure",
+        "qualified": 1,
+        "source": "evidence/raw/confirmatory/0321.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "server_response_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "c2a26c7c5efe36d0b855891839c85453059c2ec7cee0ec4683eb12534f5c7f0f"
+        }
+      },
+      {
+        "method": "DR",
+        "job": 322,
+        "endTick": 122,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0322.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "cfe6560906cc30701eddf6b3390871e0eccfb0642a4e2fe173128f4e5e634b3f"
+        }
+      },
+      {
+        "method": "DL",
+        "job": 323,
+        "endTick": 139,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0323.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "de6fad4503651c2bce422369d49620eb3fe98290beca62a87b744d00068498aa"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n5",
+    "group": "confirmatory",
+    "title": "All three methods finish after a temporary outage",
+    "jobs": [
+      324,
+      325,
+      326
+    ],
+    "focus": 5,
+    "description": "The outage lasts from network tick 30 through 49. All 16 robots qualify under each method. D-rule finishes at tick 112, Centralized at 121 and D-learn at 137.",
+    "marks": [
+      {
+        "tick": 30,
+        "label": "Outage begins"
+      },
+      {
+        "tick": 50,
+        "label": "Connection restored"
+      },
+      {
+        "tick": 112,
+        "label": "D-rule finishes"
+      },
+      {
+        "tick": 121,
+        "label": "Centralized finishes"
+      },
+      {
+        "tick": 137,
+        "label": "D-learn finishes"
+      }
+    ],
+    "case": "b10-102603-16-4-nominal",
+    "family": "offset-aisles",
+    "seed": 102603,
+    "networkSeed": 121603,
+    "network": "N5",
+    "hash": "8d648b9c8cbbd0a548590d3f74a0aeeb75c64dc81f889a343dc69f426c326867",
+    "energy": "nominal",
+    "robotCount": 16,
+    "portCount": 4,
+    "duration": 137,
+    "runs": [
+      {
+        "method": "C",
+        "job": 324,
+        "endTick": 121,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0324.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "server_response_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "9ec2d35bc29182ff1b8c6434ff9ee00b11a7cdf3f40c99b62b996db028dbbd4d"
+        }
+      },
+      {
+        "method": "DR",
+        "job": 325,
+        "endTick": 112,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0325.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "5a2dfd96eb0c8bc5b0eb6973842e8afd584e48d0ad7f6db42afd5a16a4f84cec"
+        }
+      },
+      {
+        "method": "DL",
+        "job": 326,
+        "endTick": 137,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0326.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "2a468dea9b1a542627751ea7318840eafea418c565176aa9432230b259122548"
+        }
+      }
+    ]
+  },
+  {
+    "id": "n2-counterexample",
+    "group": "confirmatory",
+    "title": "Only D-rule gets the whole team to EXIT",
+    "jobs": [
+      354,
+      355,
+      356
+    ],
+    "focus": 0,
+    "description": "With eight ports and limited initial charge, all 16 robots qualify under D-rule by tick 107. D-learn stops at tick 81 with 11 qualified exits. Centralized stops at tick 83 with none.",
+    "marks": [
+      {
+        "tick": 81,
+        "label": "D-learn stops"
+      },
+      {
+        "tick": 83,
+        "label": "Centralized stops"
+      },
+      {
+        "tick": 107,
+        "label": "D-rule finishes"
+      }
+    ],
+    "case": "b10-102603-16-8-tight",
+    "family": "offset-aisles",
+    "seed": 102603,
+    "networkSeed": 121603,
+    "network": "N2",
+    "hash": "ee9bbf7da45c97871df1879d8152221217477a99fc6e3a35ac06c83d8c8ad584",
+    "energy": "tight",
+    "robotCount": 16,
+    "portCount": 8,
+    "duration": 107,
+    "runs": [
+      {
+        "method": "C",
+        "job": 354,
+        "endTick": 83,
+        "outcome": "battery_failure",
+        "qualified": 0,
+        "source": "evidence/raw/confirmatory/0354.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "wall_s"
+          ],
+          "sha256": "42a9ba91c14df6244b8327041736659a65acaf8c1bd07e3869fd9d1f9a58793f"
+        }
+      },
+      {
+        "method": "DR",
+        "job": 355,
+        "endTick": 107,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/confirmatory/0355.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "520874e26944cc2a78507b8a71811437308bc701c2f9e8f80d14d6b188ad9bd1"
+        }
+      },
+      {
+        "method": "DL",
+        "job": 356,
+        "endTick": 81,
+        "outcome": "battery_failure",
+        "qualified": 11,
+        "source": "evidence/raw/confirmatory/0356.json.gz",
+        "originalComparison": {
+          "excludedTimingFields": [
+            "cpu_s",
+            "decision_policy_p95_ms",
+            "wall_s"
+          ],
+          "sha256": "553540b0454b2df1ec0b55ce37bc53e0c029e424c089aa29c7e6d50f16dbed38"
+        }
+      }
+    ]
+  },
+  {
+    "id": "prediction-gain",
+    "group": "development",
+    "title": "Run 231 · Prediction prevents an early release",
+    "jobs": [
+      228,
+      231
+    ],
+    "focus": 7,
+    "description": "The original centralized run ends at tick 66 after battery depletion. BLC stops at tick 26 when the receiver blocks a release command because robot 7 has only 19.98% charge. All 16 robots qualify under BPred at tick 190.",
+    "marks": [
+      {
+        "tick": 24,
+        "label": "Compare robot 7’s charge"
+      },
+      {
+        "tick": 25,
+        "label": "BLC · 19.98% charge"
+      },
+      {
+        "tick": 26,
+        "label": "Release blocked"
+      },
+      {
+        "tick": 66,
+        "label": "Original C stops"
+      },
+      {
+        "tick": 190,
+        "label": "BPred finishes"
+      }
+    ],
+    "case": "p9-0-n16-m4-tight",
+    "family": "template-00",
+    "seed": 91600,
+    "networkSeed": 91700,
+    "network": "N4",
+    "hash": "7b9b01320a7bd363d2533938c4ba6321bd0f18844f81a2cf5ccd0507f5e78e00",
+    "energy": "tight",
+    "robotCount": 16,
+    "portCount": 4,
+    "duration": 190,
+    "runs": [
+      {
+        "method": "C",
+        "job": 228,
+        "endTick": 66,
+        "outcome": "battery_failure",
+        "qualified": 0,
+        "source": "data/development/central-0228.json.gz"
+      },
+      {
+        "method": "BLC",
+        "job": 231,
+        "endTick": 26,
+        "outcome": "veto_early_release",
+        "qualified": 0,
+        "source": "evidence/raw/development/0231-before.json.gz"
+      },
+      {
+        "method": "BPred",
+        "job": 231,
+        "endTick": 190,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/development/0231-after.json.gz"
+      }
+    ]
+  },
+  {
+    "id": "prediction-regression",
+    "group": "development",
+    "title": "Run 327 · BLC finishes where BPred falls short",
+    "jobs": [
+      324,
+      327
+    ],
+    "focus": 0,
+    "description": "With BPred, robot 0 runs out of energy at tick 56. With BLC, it starts charging at tick 49 and the team finishes at tick 204. The original centralized run stops at tick 66.",
+    "marks": [
+      {
+        "tick": 36,
+        "label": "Routes diverge"
+      },
+      {
+        "tick": 42,
+        "label": "BLC · Robot 0 arrives"
+      },
+      {
+        "tick": 49,
+        "label": "BLC · Charging begins"
+      },
+      {
+        "tick": 56,
+        "label": "BPred · Robot 0 runs out"
+      },
+      {
+        "tick": 66,
+        "label": "Original C stops"
+      },
+      {
+        "tick": 204,
+        "label": "BLC finishes"
+      }
+    ],
+    "case": "p9-1-n16-m4-tight",
+    "family": "template-02",
+    "seed": 91601,
+    "networkSeed": 91701,
+    "network": "N4",
+    "hash": "e803e525b219cb5a221314334af55a6319ec2a1b0ed80ea9c05e658a8a466630",
+    "energy": "tight",
+    "robotCount": 16,
+    "portCount": 4,
+    "duration": 204,
+    "runs": [
+      {
+        "method": "C",
+        "job": 324,
+        "endTick": 66,
+        "outcome": "battery_failure",
+        "qualified": 0,
+        "source": "data/development/central-0324.json.gz"
+      },
+      {
+        "method": "BLC",
+        "job": 327,
+        "endTick": 204,
+        "outcome": "success",
+        "qualified": 16,
+        "source": "evidence/raw/development/0327-before.json.gz"
+      },
+      {
+        "method": "BPred",
+        "job": 327,
+        "endTick": 56,
+        "outcome": "battery_failure",
+        "qualified": 0,
+        "source": "evidence/raw/development/0327-after.json.gz"
+      }
+    ]
+  }
+]

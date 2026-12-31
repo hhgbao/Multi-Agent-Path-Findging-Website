@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Replay Lab | Charging Lab</title><link rel="stylesheet" href="lab.css"><link rel="icon" href="data:,"><link rel="stylesheet" href="world.css"></head>
+<body><header><a href="../index.html">Charging Lab</a><nav aria-label="Resources"><a href="../index.html#results">Study website</a><a href="../data/EVIDENCE-GUIDE.md">Evidence guide</a></nav></header>
+<main id="lab">
+<div class="intro"><div><h1>Replay Lab</h1><p>Compare how each method handles the same charging scenario.</p></div><label for="case">Scenario<select id="case"></select></label></div>
+<section aria-labelledby="title"><div class="heading"><div><p id="meta" class="meta"></p><h2 id="title"></h2><p id="description"></p></div><button id="present" type="button">Full screen</button></div>
+<div class="controls"><button type="button" id="play">Play</button><button type="button" id="prev" aria-label="Previous tick">−1</button><button type="button" id="next" aria-label="Next tick">+1</button><button type="button" id="reset-replay">Reset</button><label id="tick-label" for="tick">Tick <output id="current"></output></label><input type="range" id="tick" min="0" value="0">
+<label for="speed">Speed <select id="speed"><option value="4">4 ticks/s</option><option value="10" selected>10 ticks/s</option><option value="20">20 ticks/s</option></select></label>
+<label for="robot">Track <select id="robot"></select></label></div>
+<div class="marks" id="marks" aria-label="Key moments"></div>
+<div id="worldSlot"></div><div id="panels" class="panels"></div>
+<div class="legend"><span><i class="station">C</i> Charging port</span><span><i class="exit">E</i> EXIT</span><span><i class="wall"></i> Wall</span><span>Highlighted route shows the tracked robot's movements.</span></div>
+</section>
+<div class="details">
+<section aria-labelledby="chart-title"><h2 id="chart-title">Qualified exits over time</h2><canvas id="chart" width="850" height="322" role="img" aria-label="Qualified exits per method by simulation tick"></canvas><p id="counts"></p></section>
+<section aria-labelledby="readout"><h2 id="readout">Run details</h2><p id="source"></p><p id="endnote">Each panel keeps its final frame when the run ends. Use ← and → to step through the replay. Press Space to play or pause.</p><div id="evidence"></div></section>
+</div>
+</main><script src="../data/demo-data.js"></script><script src="../data/telemetry.js"></script><script src="monitor.js"></script><script src="lab.js"></script><script src="embed.js"></script><script src="../assets/engine/three.min.js" defer></script><script src="../assets/engine/round.js" defer></script><script src="../assets/studio.js" defer></script><script defer src="world.js"></script><script defer src="coach.js"></script></body></html>

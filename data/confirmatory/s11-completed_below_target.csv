@@ -1,0 +1,4 @@
+job_id,case,network,method,outcome,success,qualified_exits,robots
+244,b10-102602-32-8-nominal,N0,Decentralized Rule-based,success,0,30,32
+253,b10-102602-32-8-nominal,N5,Decentralized Rule-based,success,0,30,32
+446,b10-102603-50-8-nominal,N5,Decentralized Learned,success,0,49,50

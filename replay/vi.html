@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phát lại mô phỏng | Charging Lab</title><link rel="stylesheet" href="lab.css"><link rel="icon" href="data:,"><link rel="stylesheet" href="world.css"></head>
+<body><header><a href="../vi.html">Charging Lab</a><nav aria-label="Tài liệu"><a href="../vi.html#results">Kết quả</a><a href="../data/EVIDENCE-GUIDE.md">Hướng dẫn</a></nav></header>
+<main id="lab">
+<div class="intro"><div><h1>Phát lại mô phỏng</h1><p>Cùng một kịch bản, mỗi phương pháp điều phối đội robot như thế nào?</p></div><label for="case">Kịch bản<select id="case"></select></label></div>
+<section aria-labelledby="title"><div class="heading"><div><p id="meta" class="meta"></p><h2 id="title"></h2><p id="description"></p></div><button id="present" type="button">Toàn màn hình</button></div>
+<div class="controls"><button type="button" id="play">Phát</button><button type="button" id="prev" aria-label="Lùi một tick">−1</button><button type="button" id="next" aria-label="Tiến một tick">+1</button><button type="button" id="reset-replay">Đặt lại</button><label id="tick-label" for="tick">Tick <output id="current"></output></label><input type="range" id="tick" min="0" value="0">
+<label for="speed">Tốc độ <select id="speed"><option value="4">4 tick/giây</option><option value="10" selected>10 tick/giây</option><option value="20">20 tick/giây</option></select></label>
+<label for="robot">Theo dõi <select id="robot"></select></label></div>
+<div class="marks" id="marks" aria-label="Các mốc đáng chú ý"></div>
+<div id="worldSlot"></div><div id="panels" class="panels"></div>
+<div class="legend"><span><i class="station">C</i> Cổng sạc</span><span><i class="exit">E</i> EXIT</span><span><i class="wall"></i> Tường</span><span>Đường tô màu là hành trình của robot đang theo dõi.</span></div>
+</section>
+<div class="details">
+<section aria-labelledby="chart-title"><h2 id="chart-title">Số robot đến EXIT đủ pin theo thời gian</h2><canvas id="chart" width="850" height="322" role="img" aria-label="Số robot đến EXIT đủ pin theo phương pháp và thời gian"></canvas><p id="counts"></p></section>
+<section aria-labelledby="readout"><h2 id="readout">Thông tin mô phỏng</h2><p id="source"></p><p id="endnote">Khi một lượt kết thúc, bản đồ giữ nguyên trạng thái cuối. Dùng ← và → để tua từng tick. Nhấn phím cách để phát hoặc tạm dừng.</p><div id="evidence"></div></section>
+</div>
+</main><script src="../data/demo-data.js"></script><script src="../data/telemetry.js"></script><script src="monitor.js"></script><script src="lab-vi.js"></script><script src="embed.js"></script><script src="../assets/engine/three.min.js" defer></script><script src="../assets/engine/round.js" defer></script><script src="../assets/studio.js" defer></script><script defer src="world.js"></script><script defer src="coach.js"></script></body></html>

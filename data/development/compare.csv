@@ -1,0 +1,9 @@
+network,left,right,both,only_left,only_right,neither
+N0,C,BPred,14,0,0,2
+N0,BLC,BPred,14,0,0,2
+N2,C,BPred,0,0,14,2
+N2,BLC,BPred,14,0,0,2
+N4,C,BPred,0,0,13,3
+N4,BLC,BPred,6,1,7,2
+N5,C,BPred,14,0,0,2
+N5,BLC,BPred,14,0,0,2

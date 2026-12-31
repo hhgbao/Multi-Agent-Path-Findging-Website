@@ -1,0 +1,30 @@
+#worldSlot{margin-top:13px}
+.viewportBar,.angles,.focusBar,.worldActions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.viewportBar{justify-content:space-between;margin:12px 0}
+#worldSlot button{font-size:14px;font-weight:650}
+#worldSlot button[aria-pressed=true]{background:var(--tone,#c1acff);border-color:transparent;color:#10162e}
+#worldSlot .angles button{padding:5px 10px}
+.worldBox{background:radial-gradient(ellipse at 50% 45%,#253955,#111c31 78%);border-radius:14px;border:1px solid #364d6b;position:relative;overflow:hidden}
+.worldBox[hidden],.angles[hidden],.worldActions[hidden]{display:none}
+#world{display:block;width:100%;height:clamp(330px,38vw,580px);touch-action:pan-y;cursor:grab;outline-offset:-3px}
+#world:active{cursor:grabbing}
+.focusBar{font-size:14px;justify-content:space-between;background:#0a172aef;padding:10px 16px;color:#b6cde9}
+.focusBar b{color:#f5f5ff}
+.focusBar span{font-size:13px}
+#worldSlot .line3{height:4px;background:var(--tone);width:var(--fill)}
+#lab.in3d .run canvas,#lab.in3d .mode{display:none}
+#lab.in3d .state,#lab.in3d .terminal{min-height:0;margin-top:4px}
+#lab.in3d .terminal:empty{display:none}
+#lab.in3d .run h3{font-size:17px;margin-bottom:0}
+#lab.in3d .run{padding:10px 12px}
+#lab.in3d .run[data-probed=true]{border-color:var(--accent);box-shadow:inset 0 2px var(--accent)}
+#lab.in3d .legend{display:none}
+#worldSlot .angles{margin-left:auto}
+@media(max-width:680px){#world{height:clamp(220px,67vw,360px)}#worldSlot button{font-size:12px;padding:6px 8px}.focusBar{font-size:13px;padding:8px 10px}.angles,.worldActions,.viewportBar{gap:4px}#worldSlot .angles{margin-left:0}}
+@media(min-width:900px){#lab:fullscreen.in3d .heading p,#lab:fullscreen.in3d .traceNote{display:none}#lab:fullscreen.in3d #world{height:clamp(295px,46vh,680px)}#lab:fullscreen.in3d .heading h2{font-size:20px}#lab:fullscreen.in3d .flight{padding:6px 12px}#lab:fullscreen.in3d .signal{margin:5px 0}#lab:fullscreen.in3d .controls{margin:7px 0}}
+
+.coach{margin:12px 0;border:1px solid #39536f;border-radius:12px;background:#142642;color:#d7e4fc}
+.coach summary{padding:10px 14px;font-size:15px;font-weight:650;color:#a9d1ff}
+.coach>div{padding:0 16px 14px;font-size:15px}.coach ol{margin:0 0 12px;padding-left:20px;columns:2;column-gap:40px}.coach li{break-inside:avoid;margin-bottom:8px}
+.coach p{color:#aeffec;background:#0b1d31;border-left:3px solid #48d8b4;padding:12px;border-radius:6px}.coach a{margin-left:12px}
+.coach button{margin-top:10px}@media(max-width:800px){.coach ol{columns:1}.coach a{display:inline-block;margin-top:8px}.coach>div{font-size:14px}}

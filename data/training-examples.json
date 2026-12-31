@@ -1,0 +1,302 @@
+[
+  {
+    "lesson": "Selecting a station",
+    "source": "data-step6/train.jsonl.gz",
+    "line": 1,
+    "sha256": "0bc1a6553e3a9e5c540830250717a604d4d500fc0680b3ba09010fb13fd58bb2",
+    "sample": {
+      "meta": {
+        "scenario_id": "s6-f00-n6",
+        "robot_id": "vehicle_0",
+        "tick": 4,
+        "split": "train",
+        "family": "template-00",
+        "position": [
+          17,
+          4
+        ],
+        "local_view_tick": 4,
+        "station_ids": [
+          0,
+          1
+        ],
+        "received_messages": [
+          {
+            "receiver_id": "vehicle_0",
+            "received_tick": 4,
+            "message": {
+              "sender_id": "vehicle_1",
+              "sequence": 3,
+              "sent_tick": 3,
+              "expires_tick": 8,
+              "intent": {
+                "kind": "intent",
+                "station_id": 0,
+                "eta_tick": 12,
+                "wait_budget": null,
+                "yield_cell": null
+              }
+            }
+          },
+          {
+            "receiver_id": "vehicle_0",
+            "received_tick": 4,
+            "message": {
+              "sender_id": "vehicle_4",
+              "sequence": 3,
+              "sent_tick": 3,
+              "expires_tick": 8,
+              "intent": {
+                "kind": "intent",
+                "station_id": 0,
+                "eta_tick": 20,
+                "wait_budget": null,
+                "yield_cell": null
+              }
+            }
+          },
+          {
+            "receiver_id": "vehicle_0",
+            "received_tick": 4,
+            "message": {
+              "sender_id": "vehicle_5",
+              "sequence": 3,
+              "sent_tick": 3,
+              "expires_tick": 8,
+              "intent": {
+                "kind": "intent",
+                "station_id": 0,
+                "eta_tick": 12,
+                "wait_budget": null,
+                "yield_cell": null
+              }
+            }
+          }
+        ],
+        "station_readings": [
+          {
+            "station_id": 0,
+            "online": null,
+            "occupied": null,
+            "observed_tick": null,
+            "commitments": null
+          },
+          {
+            "station_id": 1,
+            "online": null,
+            "occupied": null,
+            "observed_tick": null,
+            "commitments": null
+          }
+        ]
+      },
+      "features": {
+        "battery": 24.54,
+        "charging_phase": "direct_full",
+        "stations": [
+          {
+            "dx": -7,
+            "dy": 3,
+            "distance": 10,
+            "capacity": 1,
+            "estimated_wait": 24,
+            "energy_slack": 15.14,
+            "online": null,
+            "occupied": null,
+            "information_age": null,
+            "received_intents": 3,
+            "incoming_ahead": 2,
+            "distance_to_exit": 12
+          },
+          {
+            "dx": -13,
+            "dy": 7,
+            "distance": 20,
+            "capacity": 1,
+            "estimated_wait": 4,
+            "energy_slack": 12.14,
+            "online": null,
+            "occupied": null,
+            "information_age": null,
+            "received_intents": 0,
+            "incoming_ahead": 0,
+            "distance_to_exit": 22
+          }
+        ],
+        "mask": [
+          {
+            "reachable": true,
+            "energy_ok": true,
+            "eligible": true
+          },
+          {
+            "reachable": true,
+            "energy_ok": true,
+            "eligible": true
+          }
+        ],
+        "visible_offsets": [
+          [
+            -3,
+            -2
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      "observation_hash": "24f97ce00a17a02f0038cf661b7f9ee298cc776b7388123e18b2da3cb91bd014",
+      "charge_label": {
+        "teacher_station": 0,
+        "teacher_slot": 1,
+        "dispatch_queue_position": 1,
+        "teacher_action": "select_station",
+        "assignment_status": "committed",
+        "admission_reason": null,
+        "solver_status": "not_called_at_dispatch_tick",
+        "next_executed_delta": [
+          -1,
+          0
+        ],
+        "eligible_locally": true,
+        "energy_filtered": false,
+        "revoked_tick": null,
+        "charge_start": 26,
+        "exit_tick": 52,
+        "final_battery": 84.0,
+        "outcome": "success",
+        "duplicate": false,
+        "usable_for_station_training": true
+      }
+    }
+  },
+  {
+    "lesson": "Deferring during a port outage",
+    "source": "outage7/s6-f00-n6-outage.gz",
+    "line": 1,
+    "sha256": "c80fa70b1279d79c8dae3ace92b5fe202cf0bf75cd92b39a37caeb409e283612",
+    "sample": {
+      "meta": {
+        "scenario_id": "s6-f00-n6-outage",
+        "robot_id": "vehicle_0",
+        "tick": 1,
+        "split": "train",
+        "family": "template-00",
+        "position": [
+          17,
+          4
+        ],
+        "local_view_tick": 1,
+        "station_ids": [
+          0,
+          1
+        ],
+        "received_messages": [],
+        "station_readings": [
+          {
+            "station_id": 0,
+            "online": null,
+            "occupied": null,
+            "observed_tick": null,
+            "commitments": null
+          },
+          {
+            "station_id": 1,
+            "online": null,
+            "occupied": null,
+            "observed_tick": null,
+            "commitments": null
+          }
+        ]
+      },
+      "features": {
+        "battery": 24.84,
+        "charging_phase": "direct_full",
+        "stations": [
+          {
+            "dx": -7,
+            "dy": 3,
+            "distance": 10,
+            "capacity": 1,
+            "estimated_wait": 4,
+            "energy_slack": 17.44,
+            "online": null,
+            "occupied": null,
+            "information_age": null,
+            "received_intents": 0,
+            "incoming_ahead": 0,
+            "distance_to_exit": 12
+          },
+          {
+            "dx": -13,
+            "dy": 7,
+            "distance": 20,
+            "capacity": 1,
+            "estimated_wait": 4,
+            "energy_slack": 12.44,
+            "online": null,
+            "occupied": null,
+            "information_age": null,
+            "received_intents": 0,
+            "incoming_ahead": 0,
+            "distance_to_exit": 22
+          }
+        ],
+        "mask": [
+          {
+            "reachable": true,
+            "energy_ok": true,
+            "eligible": true
+          },
+          {
+            "reachable": true,
+            "energy_ok": true,
+            "eligible": true
+          }
+        ],
+        "visible_offsets": [
+          [
+            -3,
+            -2
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      "observation_hash": "76e16f2c57b72a6305aa38c0fc38098924dc45318b40e2f8604794c5f4b277fb",
+      "charge_label": {
+        "teacher_station": null,
+        "teacher_slot": null,
+        "dispatch_queue_position": null,
+        "teacher_action": "defer",
+        "assignment_status": "deferred",
+        "admission_reason": "no_online_stations",
+        "solver_status": "not_called_at_dispatch_tick",
+        "next_executed_delta": [
+          0,
+          0
+        ],
+        "eligible_locally": null,
+        "energy_filtered": null,
+        "revoked_tick": null,
+        "charge_start": null,
+        "exit_tick": 55,
+        "final_battery": 84.0,
+        "outcome": "success",
+        "duplicate": false,
+        "usable_for_station_training": false
+      }
+    }
+  }
+]

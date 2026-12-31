@@ -1,0 +1,587 @@
+{
+  "319": {
+    "job": 319,
+    "robot": "vehicle_5",
+    "observationTick": 7,
+    "resultingTick": 8,
+    "localView": {
+      "tick": 7,
+      "static_map": {
+        "rows": [
+          "...........................",
+          "...........................",
+          "....................#......",
+          "....................#......",
+          "....#########.......#......",
+          "....................#......",
+          "....................#......",
+          "....................#..#...",
+          ".......................#...",
+          "......#############....#...",
+          ".......................#...",
+          ".......................#...",
+          ".......................#...",
+          ".............########..#...",
+          "...........................",
+          "...........................",
+          "..........................."
+        ],
+        "stations": [
+          [
+            14,
+            10
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            22,
+            13
+          ]
+        ],
+        "exit_position": [
+          26,
+          8
+        ],
+        "short_target": 20,
+        "full_target": 90.0,
+        "move_drain": 0.5,
+        "wait_drain": 0.1,
+        "request_threshold": 30,
+        "charge_rate": 5.0,
+        "reserve": 2.0
+      },
+      "self_state": {
+        "robot_id": "vehicle_5",
+        "position": [
+          3,
+          4
+        ],
+        "battery": 23.91,
+        "phase": "active",
+        "fully_charged": false,
+        "dock_online": null
+      },
+      "sensor_radius": 5,
+      "beacon_radius": 8,
+      "visible_robots": [
+        {
+          "robot_id": "vehicle_10",
+          "position": [
+            3,
+            6
+          ]
+        },
+        {
+          "robot_id": "vehicle_15",
+          "position": [
+            4,
+            8
+          ]
+        },
+        {
+          "robot_id": "vehicle_8",
+          "position": [
+            4,
+            5
+          ]
+        }
+      ],
+      "station_readings": [
+        {
+          "station_id": 0,
+          "online": null,
+          "occupied": null,
+          "observed_tick": null,
+          "commitments": null
+        },
+        {
+          "station_id": 1,
+          "online": null,
+          "occupied": null,
+          "observed_tick": null,
+          "commitments": null
+        },
+        {
+          "station_id": 2,
+          "online": true,
+          "occupied": true,
+          "observed_tick": 7,
+          "commitments": 4
+        },
+        {
+          "station_id": 3,
+          "online": null,
+          "occupied": null,
+          "observed_tick": null,
+          "commitments": null
+        }
+      ],
+      "inbox": [
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 7,
+          "message": {
+            "sender_id": "vehicle_0",
+            "sequence": 4,
+            "sent_tick": 6,
+            "expires_tick": 11,
+            "intent": {
+              "kind": "intent",
+              "station_id": 2,
+              "eta_tick": 11,
+              "wait_budget": 206,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 7,
+          "message": {
+            "sender_id": "vehicle_10",
+            "sequence": 3,
+            "sent_tick": 6,
+            "expires_tick": 11,
+            "intent": {
+              "kind": "intent",
+              "station_id": 2,
+              "eta_tick": 8,
+              "wait_budget": 208,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 6,
+          "message": {
+            "sender_id": "vehicle_15",
+            "sequence": 2,
+            "sent_tick": 5,
+            "expires_tick": 10,
+            "intent": {
+              "kind": "intent",
+              "station_id": 0,
+              "eta_tick": 17,
+              "wait_budget": 191,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 6,
+          "message": {
+            "sender_id": "vehicle_6",
+            "sequence": 1,
+            "sent_tick": 5,
+            "expires_tick": 10,
+            "intent": {
+              "kind": "intent",
+              "station_id": 0,
+              "eta_tick": 17,
+              "wait_budget": 173,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 5,
+          "message": {
+            "sender_id": "vehicle_2",
+            "sequence": 2,
+            "sent_tick": 4,
+            "expires_tick": 9,
+            "intent": {
+              "kind": "intent",
+              "station_id": 2,
+              "eta_tick": 9,
+              "wait_budget": 186,
+              "yield_cell": null
+            }
+          }
+        }
+      ],
+      "reconsider_station": false
+    },
+    "decision": {
+      "action": {
+        "move": "north",
+        "service": "none",
+        "station_id": null
+      },
+      "outgoing": {
+        "kind": "intent",
+        "station_id": 1,
+        "eta_tick": 30,
+        "wait_budget": 104,
+        "yield_cell": null
+      },
+      "reason": "select_station_advance",
+      "target_station": 1,
+      "assessments": [
+        {
+          "station_id": 0,
+          "steps": 17,
+          "wait_ticks": 24,
+          "incoming_ahead": 2,
+          "margin": 11.01,
+          "score": 41
+        },
+        {
+          "station_id": 1,
+          "steps": 23,
+          "wait_ticks": 4,
+          "incoming_ahead": 0,
+          "margin": 10.01,
+          "score": 27
+        },
+        {
+          "station_id": 2,
+          "steps": 2,
+          "wait_ticks": 32,
+          "incoming_ahead": 2,
+          "margin": 17.71,
+          "score": 34
+        },
+        {
+          "station_id": 3,
+          "steps": 28,
+          "wait_ticks": 4,
+          "incoming_ahead": 0,
+          "margin": 7.51,
+          "score": 32
+        }
+      ]
+    },
+    "shield": {
+      "reason": "approved",
+      "mode": "sole_visible_contender",
+      "destination": [
+        3,
+        3
+      ],
+      "intervened": false,
+      "precheck": {
+        "reason": "approved",
+        "mode": "sole_visible_contender",
+        "destination": [
+          3,
+          3
+        ],
+        "intervened": false
+      },
+      "final_check": {
+        "reason": "approved",
+        "mode": "sole_visible_contender",
+        "destination": [
+          3,
+          3
+        ],
+        "intervened": false
+      },
+      "checked_action": {
+        "move": "north",
+        "service": "none",
+        "station_id": null
+      }
+    },
+    "result": [
+      [
+        3,
+        3
+      ],
+      23.41,
+      "active",
+      null,
+      false
+    ]
+  },
+  "320": {
+    "job": 320,
+    "robot": "vehicle_5",
+    "observationTick": 7,
+    "resultingTick": 8,
+    "localView": {
+      "tick": 7,
+      "static_map": {
+        "rows": [
+          "...........................",
+          "...........................",
+          "....................#......",
+          "....................#......",
+          "....#########.......#......",
+          "....................#......",
+          "....................#......",
+          "....................#..#...",
+          ".......................#...",
+          "......#############....#...",
+          ".......................#...",
+          ".......................#...",
+          ".......................#...",
+          ".............########..#...",
+          "...........................",
+          "...........................",
+          "..........................."
+        ],
+        "stations": [
+          [
+            14,
+            10
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            22,
+            13
+          ]
+        ],
+        "exit_position": [
+          26,
+          8
+        ],
+        "short_target": 20,
+        "full_target": 90.0,
+        "move_drain": 0.5,
+        "wait_drain": 0.1,
+        "request_threshold": 30,
+        "charge_rate": 5.0,
+        "reserve": 2.0
+      },
+      "self_state": {
+        "robot_id": "vehicle_5",
+        "position": [
+          3,
+          4
+        ],
+        "battery": 23.91,
+        "phase": "active",
+        "fully_charged": false,
+        "dock_online": null
+      },
+      "sensor_radius": 5,
+      "beacon_radius": 8,
+      "visible_robots": [
+        {
+          "robot_id": "vehicle_10",
+          "position": [
+            3,
+            6
+          ]
+        },
+        {
+          "robot_id": "vehicle_15",
+          "position": [
+            2,
+            6
+          ]
+        },
+        {
+          "robot_id": "vehicle_2",
+          "position": [
+            4,
+            9
+          ]
+        },
+        {
+          "robot_id": "vehicle_8",
+          "position": [
+            4,
+            5
+          ]
+        }
+      ],
+      "station_readings": [
+        {
+          "station_id": 0,
+          "online": null,
+          "occupied": null,
+          "observed_tick": null,
+          "commitments": null
+        },
+        {
+          "station_id": 1,
+          "online": null,
+          "occupied": null,
+          "observed_tick": null,
+          "commitments": null
+        },
+        {
+          "station_id": 2,
+          "online": true,
+          "occupied": true,
+          "observed_tick": 7,
+          "commitments": 5
+        },
+        {
+          "station_id": 3,
+          "online": null,
+          "occupied": null,
+          "observed_tick": null,
+          "commitments": null
+        }
+      ],
+      "inbox": [
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 7,
+          "message": {
+            "sender_id": "vehicle_10",
+            "sequence": 3,
+            "sent_tick": 6,
+            "expires_tick": 11,
+            "intent": {
+              "kind": "intent",
+              "station_id": 2,
+              "eta_tick": 7,
+              "wait_budget": 216,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 7,
+          "message": {
+            "sender_id": "vehicle_2",
+            "sequence": 3,
+            "sent_tick": 6,
+            "expires_tick": 11,
+            "intent": {
+              "kind": "intent",
+              "station_id": 2,
+              "eta_tick": 10,
+              "wait_budget": 185,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 6,
+          "message": {
+            "sender_id": "vehicle_15",
+            "sequence": 2,
+            "sent_tick": 5,
+            "expires_tick": 10,
+            "intent": {
+              "kind": "intent",
+              "station_id": 2,
+              "eta_tick": 8,
+              "wait_budget": 236,
+              "yield_cell": null
+            }
+          }
+        },
+        {
+          "receiver_id": "vehicle_5",
+          "received_tick": 6,
+          "message": {
+            "sender_id": "vehicle_6",
+            "sequence": 1,
+            "sent_tick": 5,
+            "expires_tick": 10,
+            "intent": {
+              "kind": "intent",
+              "station_id": 0,
+              "eta_tick": 17,
+              "wait_budget": 173,
+              "yield_cell": null
+            }
+          }
+        }
+      ],
+      "reconsider_station": false
+    },
+    "decision": {
+      "action": {
+        "move": "wait",
+        "service": "none",
+        "station_id": null
+      },
+      "outgoing": null,
+      "reason": "queue_at_goal",
+      "target_station": 2,
+      "assessments": [
+        {
+          "station_id": 0,
+          "steps": 17,
+          "wait_ticks": 14,
+          "incoming_ahead": 1,
+          "margin": 12.01,
+          "score": 31
+        },
+        {
+          "station_id": 1,
+          "steps": 23,
+          "wait_ticks": 4,
+          "incoming_ahead": 0,
+          "margin": 10.01,
+          "score": 27
+        },
+        {
+          "station_id": 2,
+          "steps": 2,
+          "wait_ticks": 32,
+          "incoming_ahead": 2,
+          "margin": 17.71,
+          "score": 34
+        },
+        {
+          "station_id": 3,
+          "steps": 28,
+          "wait_ticks": 4,
+          "incoming_ahead": 0,
+          "margin": 7.51,
+          "score": 32
+        }
+      ]
+    },
+    "shield": {
+      "reason": "wait",
+      "mode": "stationary",
+      "destination": null,
+      "intervened": false,
+      "precheck": {
+        "reason": "wait",
+        "mode": "stationary",
+        "destination": null,
+        "intervened": false
+      },
+      "final_check": {
+        "reason": "wait",
+        "mode": "stationary",
+        "destination": null,
+        "intervened": false
+      },
+      "checked_action": {
+        "move": "wait",
+        "service": "none",
+        "station_id": null
+      }
+    },
+    "result": [
+      [
+        3,
+        4
+      ],
+      23.81,
+      "active",
+      null,
+      false
+    ]
+  }
+}

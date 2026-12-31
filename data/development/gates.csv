@@ -1,0 +1,8 @@
+﻿network,left,right,n,both,only_left,only_right,neither,left_qtsr,right_qtsr,delta_pp,mean_left_ms,mean_right_ms,mean_delta_ticks,median_delta_ticks,delta_qualified_exits,delta_dead,delta_unserved,delta_bytes,delta_packets,delta_violations,lost_left_ids,gained_right_ids,regressions,status
+ALL,BLC,BPred,64,48,1,7,8,76.5625,85.9375,9.375,125.8958333,121.4166667,-4.4791667,0.0,119,0,-79,2902720,11265,0,327,39 111 135 207 231 279 375,lost success,flagged
+ALL,DR,DR-pre,64,31,0,1,32,48.4375,50.0,1.5625,104.5806452,104.1935484,-0.3870968,0,8,-1,0,4581,89,0,,82,none,development only
+ALL,DR,DR-exit,64,30,1,1,32,48.4375,48.4375,0.0,104.2666667,103.4666667,-0.8,0.0,5,0,1,-312673,-1139,0,94,82,"N0 qualified, N5 dead, N5 teams, N5 qualified, lost success",flagged
+ALL,DR,DR-both,64,31,0,1,32,48.4375,50.0,1.5625,104.5806452,103.6451613,-0.9354839,0,13,-1,2,-254484,-908,0,,82,N0 qualified,flagged
+ALL,DL,DL-pre,64,29,0,0,35,45.3125,45.3125,0.0,120.3448276,120.3448276,0,0,3,0,-1,231771,894,0,,,none,development only
+ALL,DL,DL-exit,64,29,0,0,35,45.3125,45.3125,0.0,120.3448276,120.2068966,-0.137931,0,0,0,1,-12638,-90,0,,,none,development only
+ALL,DL,DL-both,64,29,0,0,35,45.3125,45.3125,0.0,120.3448276,120.2068966,-0.137931,0,3,0,0,219133,804,0,,,none,development only

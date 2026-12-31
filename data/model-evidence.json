@@ -1,0 +1,135 @@
+{
+  "lineage": {
+    "train": {
+      "examples": 862,
+      "deferred": 90,
+      "counts_by_source": {
+        "data-step6": 593,
+        "outage7": 179,
+        "partial7": 90
+      },
+      "defer_by_source": {
+        "outage7": 90
+      }
+    },
+    "validation": {
+      "examples": 176,
+      "deferred": 8,
+      "counts_by_source": {
+        "data-step6": 130,
+        "outage7": 27,
+        "partial7": 19
+      },
+      "defer_by_source": {
+        "outage7": 8
+      }
+    },
+    "dagger_validation": {
+      "r1": {
+        "exits": 112,
+        "teams": 13,
+        "loss": 0.591
+      },
+      "r2": {
+        "exits": 98,
+        "teams": 11,
+        "loss": 0.571
+      }
+    },
+    "round1_by_network": {
+      "N5": 95,
+      "N8": 88,
+      "N0": 147
+    },
+    "round1_queried": 698,
+    "locked_weights": "c1c7afa374dbec95d1a1bdde1904ef38ca243539ceb5ad499e3d4df36407f02c"
+  },
+  "bc": {
+    "seeds": [
+      7,
+      17,
+      27
+    ],
+    "hidden": [
+      128,
+      64
+    ],
+    "activation": "ReLU",
+    "loss": "CrossEntropy",
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "batch": 256,
+    "max_epochs": 30,
+    "patience": 5,
+    "samples": {
+      "train": {
+        "rows": 862,
+        "defer": 90,
+        "forced": 14
+      },
+      "validation": {
+        "rows": 176,
+        "defer": 8,
+        "forced": 0
+      }
+    },
+    "torch": "2.15.0+cu132",
+    "device": "cpu",
+    "selection": "one minimum validation CE per seed, then rollout7.rank on 15 N0 episodes"
+  },
+  "dagger": {
+    "round": 1,
+    "control": false,
+    "seed": 808,
+    "epochs": 10,
+    "steps_per_epoch": 5,
+    "lr": 0.0003,
+    "old_per_step": 192,
+    "aggregated_per_step": 64,
+    "pool": 330,
+    "parent_sha": "6b17a2a5bbcc8de97ac66490205d178e512d03dc61e766636de8bc03ece3dff9"
+  },
+  "featureSchema": {
+    "order": [
+      "battery",
+      "below_short",
+      "after_short",
+      "visible",
+      "eligible_count",
+      "known_offline",
+      "defer",
+      "dx",
+      "dy",
+      "distance",
+      "capacity",
+      "estimated_wait",
+      "energy_slack",
+      "online",
+      "occupied",
+      "information_age",
+      "received_intents",
+      "incoming_ahead",
+      "distance_to_exit",
+      "missing_dx",
+      "missing_dy",
+      "missing_distance",
+      "missing_capacity",
+      "missing_estimated_wait",
+      "missing_energy_slack",
+      "missing_online",
+      "missing_occupied",
+      "missing_information_age",
+      "missing_received_intents",
+      "missing_incoming_ahead",
+      "missing_distance_to_exit"
+    ],
+    "unknown": "zero + missing indicator",
+    "defer": "last token before padding, zero station fields",
+    "mask": "eligible or defer, no padding",
+    "clip": [
+      -5,
+      5
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+﻿family,network,left,right,both,left_only,right_only,neither,mean_ticks
+all,N0,Centralized,Decentralized Rule-based,7,18,0,11,18.7143
+all,N0,Decentralized Rule-based,Decentralized Learned,7,0,3,26,7.5714
+all,N2,Centralized,Decentralized Rule-based,0,0,9,27,NA
+all,N2,Decentralized Rule-based,Decentralized Learned,7,2,4,23,8.8571
+all,N4,Centralized,Decentralized Rule-based,0,0,9,27,NA
+all,N4,Decentralized Rule-based,Decentralized Learned,8,1,2,25,15
+all,N5,Centralized,Decentralized Rule-based,6,17,0,13,-3.1667
+all,N5,Decentralized Rule-based,Decentralized Learned,5,1,4,26,14.4
+all,all,Centralized,Decentralized Rule-based,13,35,18,78,8.6154
+all,all,Decentralized Rule-based,Decentralized Learned,27,4,13,100,11.3704
+cross-passages,N0,Centralized,Decentralized Rule-based,2,7,0,3,17.5
+cross-passages,N0,Decentralized Rule-based,Decentralized Learned,2,0,0,10,7
+cross-passages,N2,Centralized,Decentralized Rule-based,0,0,3,9,NA
+cross-passages,N2,Decentralized Rule-based,Decentralized Learned,2,1,1,8,8.5
+cross-passages,N4,Centralized,Decentralized Rule-based,0,0,3,9,NA
+cross-passages,N4,Decentralized Rule-based,Decentralized Learned,2,1,0,9,8
+cross-passages,N5,Centralized,Decentralized Rule-based,1,8,0,3,-10
+cross-passages,N5,Decentralized Rule-based,Decentralized Learned,1,0,1,10,15
+cross-passages,all,Centralized,Decentralized Rule-based,3,15,6,24,8.3333
+cross-passages,all,Decentralized Rule-based,Decentralized Learned,7,2,2,37,8.8571
+offset-aisles,N0,Centralized,Decentralized Rule-based,3,5,0,4,13.6667
+offset-aisles,N0,Decentralized Rule-based,Decentralized Learned,3,0,1,8,10.3333
+offset-aisles,N2,Centralized,Decentralized Rule-based,0,0,3,9,NA
+offset-aisles,N2,Decentralized Rule-based,Decentralized Learned,2,1,2,7,13
+offset-aisles,N4,Centralized,Decentralized Rule-based,0,0,4,8,NA
+offset-aisles,N4,Decentralized Rule-based,Decentralized Learned,4,0,0,8,18.25
+offset-aisles,N5,Centralized,Decentralized Rule-based,3,5,0,4,-7
+offset-aisles,N5,Decentralized Rule-based,Decentralized Learned,2,1,1,8,24
+offset-aisles,all,Centralized,Decentralized Rule-based,6,10,7,25,3.3333
+offset-aisles,all,Decentralized Rule-based,Decentralized Learned,11,2,4,31,16.1818
+rooms-with-doors,N0,Centralized,Decentralized Rule-based,2,6,0,4,27.5
+rooms-with-doors,N0,Decentralized Rule-based,Decentralized Learned,2,0,2,8,4
+rooms-with-doors,N2,Centralized,Decentralized Rule-based,0,0,3,9,NA
+rooms-with-doors,N2,Decentralized Rule-based,Decentralized Learned,3,0,1,8,6.3333
+rooms-with-doors,N4,Centralized,Decentralized Rule-based,0,0,2,10,NA
+rooms-with-doors,N4,Decentralized Rule-based,Decentralized Learned,2,0,2,8,15.5
+rooms-with-doors,N5,Centralized,Decentralized Rule-based,2,4,0,6,6
+rooms-with-doors,N5,Decentralized Rule-based,Decentralized Learned,2,0,2,8,4.5
+rooms-with-doors,all,Centralized,Decentralized Rule-based,4,10,5,29,16.75
+rooms-with-doors,all,Decentralized Rule-based,Decentralized Learned,9,0,7,32,7.4444
